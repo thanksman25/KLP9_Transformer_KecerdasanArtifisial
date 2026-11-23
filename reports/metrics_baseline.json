@@ -1,0 +1,29 @@
+{
+    "model_name": "TF-IDF + Logistic Regression",
+    "best_params": {
+        "C": 10.0,
+        "class_weight": "balanced"
+    },
+    "accuracy": 0.9843550446998723,
+    "macro_f1": 0.9824371131854516,
+    "macro_precision": 0.9796664680924267,
+    "macro_recall": 0.9853821583306317,
+    "class_valid": {
+        "precision": 0.994205697730565,
+        "recall": 0.9823473282442748,
+        "f1": 0.988240940724742,
+        "support": 2096
+    },
+    "class_hoax": {
+        "precision": 0.9651272384542884,
+        "recall": 0.9884169884169884,
+        "f1": 0.9766332856461611,
+        "support": 1036
+    },
+    "confusion_matrix": {
+        "TN": 2059,
+        "FP": 37,
+        "FN": 12,
+        "TP": 1024
+    }
+}
