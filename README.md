@@ -286,4 +286,4 @@ python src/train_indobert.py
 Atau buka dan jalankan berurutan notebook `01` hingga `04` di folder [`notebooks/`](notebooks/).
 
 ### Lampiran & Video Demonstrasi Aplikasi
-- **Tautan Video Demonstrasi (YouTube)**: `https://youtu.be/...` *(tautan akan diperbarui setelah video demonstrasi diunggah)*
+- **Tautan Video Demonstrasi (YouTube)**: [https://youtu.be/tOm5lbQDzL0](https://youtu.be/tOm5lbQDzL0)
